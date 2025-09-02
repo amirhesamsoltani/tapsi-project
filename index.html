@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tapsi.ir</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hamburger-menu">
+      <a href="">وبلاگ</a>
+      <a href="">فرصت های شغلی</a>
+      <a href="">تپسی پک</a>
+      <a href="">امورسهام</a>
+      <a href="">پشتیبانی</a>
+      <a href="">ویدیوها</a>
+    </div>
+    <header>
+      <div id="container-nav-div"">
+        <div  id="navbar-logo">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="102"
+            height="22"
+            viewBox="0 0 102 22"
+            >
+            <g fill-rule="evenodd">
+              <path
+                fill="#000"
+                d="M102 5.946h-3.222v4.28H91.8v-4.28h-3.221v4.28h-5.637a1.878 1.878 0 0 1-1.879-1.872V5.946h-3.221v2.408a1.878 1.878 0 0 1-1.879 1.873 1.878 1.878 0 0 1-1.879-1.873V5.946h-3.221v2.408a1.878 1.878 0 0 1-1.879 1.873h-1.879V5.946h-3.22v4.28h-17.18v3.212h3.758v.535c0 2.656-2.167 4.816-4.831 4.816-2.664 0-4.832-2.16-4.832-4.816v-3.746H37.58v3.746c0 4.426 3.613 8.027 8.053 8.027 4.44 0 8.052-3.6 8.052-8.027v-.535H68.985a5.09 5.09 0 0 0 3.489-1.381 5.09 5.09 0 0 0 3.49 1.38 5.09 5.09 0 0 0 3.489-1.38 5.089 5.089 0 0 0 3.489 1.38H102V5.947z"
+              ></path>
+              <path
+                fill="#000"
+                d="M84.702 19.297h3.854V22h3.304v-5.946h-7.158zM102 0h-6.561v2.973H102z"
+              ></path>
+              <path
+                fill="#FF5B35"
+                d="M26.842 11.297H10.737V5.946h16.105zM26.842 22H0v-5.351h26.842z"
+              ></path>
+            </g>
+          </svg>
+        </div>
+        <img src="pics/icons8-hamburger-menu-64.png"  onclick="mybutton()" id="menu-icon">
+        <div id="nav-link-div">
+          <a href="">ویدیوها</a>
+          <a href="">پشتیبانی</a>
+          <a href="">امور سهام</a>
+          <a href="">تپسی پک</a>
+          <a href="">فرصت های شغلی</a>
+          <a href="">وبلاگ</a>
+          <a href="">دانلود تپسی</a>
+        </div>
+      </div>
+      <div id="signup-container-div">
+        <img src="pics/mockup-phone.webp" alt="mockup-phone">
+        <div id="signup-links-container-div">
+          <div id="tapsi-texts-div">
+            <h1 style="font-size:xx-large; color: white;">تپسی</h1>
+            <h2 style="color: white;">اپلیکیشن درخواست خودرو و پیک</h2>
+          </div>
+          <div id="signup-links-div">
+            <a href="" style="background-color: white; color: #000000;">دانلود اپلیکیشن مسافران</a>
+            <a href="" style="background-color: white; color: #000000;">وب اپلیکیشن مسافران</a>
+            <a href="">ثبت نام راننده خودرو</a>
+            <a href="">ثبت نام راننده موتور</a>
+            <a href="">دانلود اپلیکیشن رانندگان</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div id="tapsi-services-container-div">
+        <h1 style="margin-right: 60px;">سرویس های تپسی</h1>
+        <div id="tapsi-services-links-div">
+          <a onclick="myservice1()"><img src="pics/cc-classic.png" alt=""><p>تپسی کلاسیک</p></a>
+          <a onclick="myservice2()"><img src="pics/cc-tel.png" alt=""><p>تپسی تلفنی</p></a>
+          <a onclick="myservice3()" ><img src="pics/cc-line.png" alt=""><p>تپسی لاین</p></a>
+          <a onclick="myservice4()"><img src="pics/cc-motopeyk.png" alt=""><p>موتوپیک</p></a>
+          <a onclick="myservice5()"><img src="pics/cc-autopeyk.png" alt=""><p>اتوپیک</p></a>
+          <a onclick="myservice6()"><img src="pics/cc-plus.png" alt=""><p>تپسی پلاس</p></a>
+          <a onclick="myservice7()"><img src="pics/cc-hamyar.png" alt=""><p>همیار</p></a>
+        </div>
+        <div id="services-description-container-div">
+          <div id="description-text">
+            <h2>تپسی کلاسیک</h2>
+            <p>با سرویس کلاسیک تپسی، یک خودروی اختصاصی برای رسیدن به مقصدتان دارید. تپسی کلاسیک، راهی سریع و آسان برای سفرهای 
+              درون‌شهری در هر ساعتی از روز است. در این سرویس، شما امکان تعیین دو یا چند مقصد و همچنین توقف در مسیر را دارید.
+            </p>
+          </div>
+          <div id="description-img">
+            <img src="pics/illus-classic.webp" alt="">
+          </div>
+        </div>
+      </div>
+      <hr>
+      <div id="tapsi-services-description-container-div">
+        <div id="tapsi-business-div">
+          <div id="tapsi-business-desc-div">
+            <h1>خدمات تپسی ویژه کسب‌وکارها</h1>
+            <p>پنل سازمانی تپسی، یک سامانه تحت وب است که به سادگی امکا
+              ن درخواست هم‌زمان تعداد نامحدودی خودرو و پیک را برای کسب‌وکارها و سازم
+              ان‌ها فراهم می‌کند. و با استفاده از آن می‌
+              توانید ماموریت های درون‌شهری و ارسال کالاهای خود را به سادگی مدیریت کنید.
+            </p>
+            <a>اطلاعات بیشتر سرویس سازمانی    &nbsp;&nbsp;></a>
+            <a>ورود و ثبت نام پنل سازمانی</a>
+          </div>
+          <div id="tapsi-business-img">
+            <img src="pics/i-mac.webp" alt="tapsi-business">
+          </div>
+        </div>
+        <div id="tapsi-credit-code-div">
+          <div id="tapsi-code-desc-div">
+            <h1>خرید کد اعتبار تپسی</h1>
+            <p>کد اعتبار تپسی امکان استفاده از تخفیف یک تا ده درصدی سفر با تپسی را برای کاربران، ک
+              سب و کارها و سازمان‌ها فراهم می‌کند. تنها با صرف چند دقیقه می‌توا
+              نید این کد را تهیه کنید تا هزی
+              نه سفرهایتان با تپسی را کاهش دهید یا آن را در اختیار کارکنان و مشتریانتان بگذارید.
+            </p>
+            <a>خرید کد اعتبار و تخفیف</a>
+          </div>
+          <div id="tapsi-code-img">
+            <img src="pics/macbook.webp">
+          </div>
+        </div>
+      </div>
+      <div id="hoverable-desc-div-container">
+        <div class="hoverable-desc-div">
+          <h2>بسته امنیت سفر</h2>
+          <p>امکانات ویژه امنیت سفر، شامل اشتراک سفر و پشتیبانی ۲۴ ساعته تیم متخصصین امنیت تپسی</p>
+        </div>
+        <div class="hoverable-desc-div">
+          <h2>درخواست تلفنی</h2>
+          <p>امکان درخواست خودرو بدون نیاز به اینترنت و اپلیکیشن، از طریق تماس با شماره ۱۶۳۰</p>
+        </div>
+        <div class="hoverable-desc-div">
+          <h2>دسترس پذیری برای توان یابان</h2>
+          <p>امکان استفاده کاربران نابینا و ناشنوا از اپلیکیشن تپسی و عدم کسر کمیسیون از سفر مسافران ویلچردار</p>
+        </div>
+        <div class="hoverable-desc-div">
+          <h2>امکانات هوشمند</h2>
+          <p>سهولت استفاده از اپلیکیشن با پیشنهاد مبدا و مقصد سفر، مقاصد منتخب و پیشنهادهای ویژه شما</p>
+        </div>
+      </div>
+      <div id="tapsi-driver-benefits-container-div">
+        <div id="tapsi-driver-benefits-text-container-div">
+          <div>
+            <h1>مزایای تپسی برای رانندگان تاکسی اینترنتی</h1>
+            <p>رانندگان (سفیران) به‌عنوان همکاران تپسی، جایگاه ویژه‌ای برای شرکت دارند. به همین‌دلیل مزایای مختلفی برای آنها در نظر گرفته شده است.</p>
+          </div>
+          <div>
+            <h3>کسب درآمد روزانه، پایدار و بدون محدودیت</h3>
+            <p>۱. امکان تسویه‌ی اعتبار در هر ساعت از شبانه‌روز</p>
+            <p>۲. طرح‌های تشویقی، ماموریت‌ها‌، پاداش و اعطای وام‌های قرض‌الحسنه به‌طور دوره‌ای</p>
+            <p>۳. نمایش مکان‌های پردرخواست در اپلیکیشن و دریافت سفرهای طلایی</p>
+          </div>
+          <div>
+            <h3>تضمین امنیت و پشتیبانی رانندگان</h3>
+            <p>۱. پشتیبانی ۲۴ ساعته</p>
+            <p>۲. امکانات امنیت سفر شامل تماس اضطراری با واحد امنیت و پشتیبانی ۲۴ ساعته تیم امنیت</p>
+          </div>
+          <div>
+            <h3>واریز سهمیه بنزین ویژه رانندگان تپسی</h3>
+            <p>۱. نمایش میزان پیمایش ماهانه درون اپلیکیشن</p>
+            <p>۲. محاسبه‌ی مسافت طی شده تا مسافر در پیمایش</p>
+          </div>
+          <div>
+            <h3>استفاده از مزایای باشگاه رانندگان تپسی</h3>
+            <p>۱. تخفیف روی خدمات خودرو مانند بیمه، سرویس‌های دوره‌ای، خرید لاستیک و ...</p>
+            <p>۲. تخفیف روی خدمات رفاهی مانند وام قرض‌الحسنه، خدمات درمانی، خرید اقساطی و ...</p>
+          </div>
+          <div id="tapsi-driver-benefits-links-container-div">
+            <a href="">ثبت نام راننده تاکسی آنلاین</a>
+            <a href="">دانلود برنامه تپسی راننده</a>
+          </div>
+        </div>
+        <div id="tapsi-driver-benefits-img-container-div">
+          <img src="pics/driver.webp" alt="driver-pic">
+        </div>
+      </div>
+      <div id="tapsi-weblog-container-div">
+        <div id="weblogs-header-div"><h1>تازه‌ترین‌های وبلاگ تپسی</h1></div>
+        <div id="weblogs-div">
+          <div>
+            <h3>قانون رانندگی در حالت مستی چیست؟</h3>
+            <p>عدم هوشیاری به دلیل مستی یکی از دلایل رایج تصادف در ایران است. مستی در هنگام رانندگی نه تنها جرم است بلکه به خاطر حرام بودن فعل مصرف نوشیدنی‌های الکلی در دین اسلام، مجازات دینی و شرعی را هم شامل می‌شود.</p>
+          </div>
+          <div>
+            <h3> محاسبه اضافه کاری در شرایط مختلف منطبق بر قانون کار 1402</h3>
+            <p>اضافه ‌كاری و نحوه محاسبه آن يكی از اصول مهمی است که هم کارجو و هم کارفرما باید از آن مطلع باشند. اضافه کاری مفهومی پویا است و سالانه نسبت به میزان پایه حقوق نسبت به سال قبل افزایش پیدا می‌کند</p>
+          </div>
+          <div>
+            <h3>چگونه شغل بعد از بازنشستگی انتخاب کنیم؟</h3>
+            <p>الا رفتن هزینه‌های زندگی باعث شده که حتی بازنشسته‌ها هم مجددا تمایل به کار کردن داشته باشند؛ گواه این امر درخواست زیاد بازگشت به کار مجدد از طرف بازنشستگان است. اما سوال مهمی که برای این دسته از نیروهای کار پیش می‌آید این است که می‌توان بعد از بازنشتگی به کار بازگشت؟ مانع قانونی بابت آن وجود ندارد؟</p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div id="cities-container-div">
+        <h1>تپسی در ایران</h1>
+        <div id="cities-div">
+          <div>
+            <h3>تهران</h3><h3>Tehran</h3>
+          </div>
+          <div>
+            <h3>کرج</h3><h3>Karaj</h3>
+          </div>
+          <div>
+            <h3>مشهد</h3><h3>Mashhad</h3>
+          </div>
+          <div>
+            <h3>اصفهان</h3><h3>Isfahan</h3>
+          </div>
+          <div>
+            <h3>شیراز</h3><h3>Shiraz</h3>
+          </div>
+          <div>
+            <h3>ارومیه</h3><h3>Urmia</h3>
+          </div>
+          <div>
+            <h3>لاهیجان</h3><h3>Lahijan</h3>
+          </div>
+          <div>
+            <h3>رشت</h3><h3>Rasht</h3>
+          </div>
+          <div>
+            <h3>انزلی</h3><h3>Anzali</h3>
+          </div>
+          <div>
+            <h3>تبریز</h3><h3>Tabriz</h3>
+          </div>
+          <div>
+            <h3>ساری</h3><h3>Sari</h3>
+          </div>
+          <div>
+            <h3>یزد</h3><h3>Yazd</h3>
+          </div>
+          <div>
+            <h3>کرمان</h3><h3>Kerman</h3>
+          </div>
+          <div>
+            <h3>قم</h3><h3>Qom</h3>
+          </div>
+          <div>
+            <h3>اهواز</h3><h3>Ahvaz</h3>
+          </div>
+          <div>
+            <h3>بابل</h3><h3>Babol</h3>
+          </div>
+          <div>
+            <h3>قائم‌شهر</h3><h3>Qaem Shar</h3>
+          </div>
+          <div>
+            <h3>آمل</h3><h3>Amol</h3>
+          </div>
+          <div>
+            <h3>کرمانشاه</h3><h3>Kermanshah</h3>
+          </div>
+          <div>
+            <h3>گرگان</h3><h3>Gorgan</h3>
+          </div>
+          <div>
+            <h3>قزوین</h3><h3>Qazvin</h3>
+          </div>
+          <div>
+            <h3>اراک</h3><h3>Arak</h3>
+          </div>
+          <div>
+            <h3>نیشابور</h3><h3>Neyshabur</h3>
+          </div>
+          <div>
+            <h3>نور</h3><h3>Nur</h3>
+          </div>
+          <div>
+            <h3>محمودآباد</h3><h3>Mahmudabad</h3>
+          </div>
+          <div>
+            <h3>بجنورد</h3><h3>Bojnord</h3>
+          </div>
+          <div>
+            <h3>اردبیل</h3><h3>Ardabil</h3>
+          </div>
+          <div>
+            <h3>همدان</h3><h3>Hamadan</h3>
+          </div>
+          <div>
+            <h3>خرم آباد</h3><h3>Khorramabad</h3>
+          </div>
+          <div>
+            <h3>کیش</h3><h3>Kish</h3>
+          </div>
+        </div>
+      </div>
+      <div id="footer-links-container-div" style="background-color: #000000; color: rgb(255, 255, 255);">
+        <div id="footer-links">
+          <div id="footer-header-text-div">
+            <img src="pics/tapsi-logo-white.svg" alt="" style="width: 170px;">
+            <p style="font-size:smaller ;">اپلیکیشن درخواست خودرو و پیک</p>
+            <p style="opacity: 50%; font-size: smaller;">تمام حقوق مادی و معنوی این وبسایت متعلق به تپسی است.</p>
+          </div>
+          <div id="footer-link-lists">
+            <ul>
+              <li>تپسی</li>
+              <li>وبلاگ تپسی</li>
+              <li>فرصت شغلی</li>
+              <li>تماس با ما</li>
+              <li>لوگو و هویت سازمانی</li>
+              <li>معرفی راننده به تپسی</li>
+              <li>استخدام بازاریاب</li>
+            </ul>
+            <ul>
+              <li>مسافران</li>
+              <li>دانلود اپ مسافر</li>
+              <li>نسخه وب تپسی</li>
+              <li>پرسش‌های متداول مسافران</li>
+              <li>شرایط و قوانین مسافران</li>
+              <li>باشگاه مشتریان</li>
+            </ul>
+            <ul>
+              <li>رانندگان</li>
+              <li>دانلود اپ سفیر</li>
+              <li>ثبت نام راننده تاکسی اینترنتی</li>
+              <li>پرسش‌های متداول سفیران</li>
+              <li>شرایط و قوانین سفیران</li>
+              <li>باشگاه سفیران</li>
+              <li>ثبت نام راننده موتور</li>
+            </ul>
+            <ul>
+              <li>کسب و کارها</li>
+              <li>پنل سازمانی تپسی</li>
+              <li>خرید کد اعتبار و تخفیف</li>
+              <li>دریافت API</li>
+            </ul>
+          </div>
+          <div id="footer-link-img-div">
+            <div>
+            <img src="pics/etehadiye.png" alt="">
+            </div>
+            <div>
+            <img src="pics/logo.png" alt="">
+            </div>
+          </div>
+        </div>
+        <div id="footer-media-links">
+          <div><p>تپسی در شبکه‌های اجتماعی</p></div>
+          <div id="media-link-svg">
+            <img src="pics/facebook.svg" alt="">
+            <img src="pics/instagram.svg" alt="">
+            <img src="pics/twitter.svg" alt="">
+            <img src="pics/linkedin.svg" alt="" style="width: 23px; height: 19px;">
+            <img src="pics/telegram.svg" alt="">
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      function myservice1(){
+        document.getElementById("description-text").innerHTML = "<h2>تپسی کلاسیک</h2><p>با سرویس کلاسیک تپسی، یک خودروی اختصاصی برای رسیدن به مقصدتان دارید. تپسی کلاسیک، راهی سریع و آسان برای سفرهای درون‌شهری در هر ساعتی از روز است. در این سرویس، شما امکان تعیین دو یا چند مقصد و همچنین توقف در مسیر را دارید.</p>";
+        document.getElementById("description-img").innerHTML = "<img src='pics/illus-classic.webp'>";
+      }
+      function myservice2(){
+        document.getElementById("description-text").innerHTML = "<h2>تپسی تلفنی</h2><p>سرویس تپسی تلفنی یا ۱۶۳۰، این امکان را به شما می‌دهد که بدون نیاز به اینترنت و اپلیکیشن، درخواست خودرو بدهید. این سرویس تاکسی تلفنی مناسب زمانی است که به هر دلیلی دسترسی به اینترنت یا اپلیکیشن ندارید. همچنین سرویس تلفنی تپسی، راه حلی مناسب برای افرادی است که کار کردن با اپلیکیشن‌های موبایلی برایشان راحت نیست.</p>";
+        document.getElementById("description-img").innerHTML = "<img src= 'pics/illus-tel.webp'>";
+      }
+      function myservice3(){
+        document.getElementById("description-text").innerHTML = "<h2>تپسی لاین</h2><p>تپسی لاین سرویسی است که امکان سفر اشتراکی را برایتان فراهم می‌کند. در این سرویس شما با مسافر دیگری که هم‌مسیرتان است، هم‌سفر خواهید بود و هزینه سفرتان تقسیم می‌شود.</p>";
+        document.getElementById("description-img").innerHTML = "<img src= 'pics/illus-line.webp'>";
+      }
+      function myservice4(){
+        document.getElementById("description-text").innerHTML = "<h2>موتوپیک</h2><p>با استفاده از سرویس موتوپیک، بسته‌ها و مرسولاتتان با پیک موتور به مقصد ارسال می‌شوند. این سرویس مناسب زمانی است که می‌خواهید مرسوله سریع‌تر به مقصد برسد. در این سرویس، شما می‌توانید مسیر رسیدن مرسوله‌تان به مقصد را به صورت لحظه‌ای روی نقشه دنبال کنید.</p>";
+        document.getElementById("description-img").innerHTML = "<img src= 'pics/illus-motopeyk.webp'>";
+      }
+      function myservice5(){
+        document.getElementById("description-text").innerHTML = "<h2>اتوپیک</h2><p>اتوپیک سرویسی برای ارسال بسته‌های شما با خودرو است. این سرویس، برای زمانی مناسب است که بسته‌های شما، با موتور قابل ارسال نیستند و یا در حین جابجایی، نیاز به مراقبت بیشتری دارند. در این سرویس نیز امکان رصد لحظه ‌به لحظه موقعیت مکانی مرسوله تا زمان رسیدن به مقصد فراهم است.</p>";
+        document.getElementById("description-img").innerHTML = "<img src= 'pics/illus-autopeyk.webp'>";
+      }
+      function myservice6(){
+        document.getElementById("description-text").innerHTML = "<h2>تپسی پلاس</h2><p>در سرویس پلاس تاکسی اینترنتی تپسی، خودرویی با مدل بالاتر و عمر کمتر، به دنبال شما خواهد آمد. همچنین، رانندگان این سرویس بالاترین امتیاز را از مسافران دریافت کرده‌اند. در این سرویس که در حال حاضر در تهران فعال است، امکان تعیین چند مقصد یا توقف در حین سفر، وجود دارد.</p>";
+        document.getElementById("description-img").innerHTML = "<img src= 'pics/illus-plus.webp'>";
+      }
+      function myservice7(){
+        document.getElementById("description-text").innerHTML = "<h2>همیار</h2><p>سرویس همیار تپسی، به جای شما خرید می‌کند. کافیست فروشگاه مورد نظر خود را به عنوان مبدا مشخص کرده و لیست خریدتان را داخل اپ وارد کنید. این خرید‌ها می‌تواند از سوپرمارکت یا داروخانه مورد نظر شما باشند.</p>";
+        document.getElementById("description-img").innerHTML = "<img src= 'pics/illus-hamyar.webp'>";
+      }
+      var clicked = false;
+      function mybutton(){
+        if (clicked){
+          document.getElementById("hamburger-menu").style.display = "flex";
+        document.getElementById("menu-icon").src = "pics/icons8-x-64.png";
+        } else{
+          document.getElementById("hamburger-menu").style.display = "none";
+          document.getElementById("menu-icon").style.transition = "3s";
+          document.getElementById("menu-icon").src = "pics/icons8-hamburger-menu-64.png";
+        }
+        clicked=!clicked;
+      }
+       
+        
+    </script>
+  </body>
+</html>
